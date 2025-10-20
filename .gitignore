@@ -1,0 +1,16 @@
+# Ignore OS/editor files
+*.log
+*.swp
+.DS_Store
+.cache/
+
+# Ignore SSH keys
+.ssh/*
+
+
+.docker/
+Vagrantfile
+*.pem
+
+# Ignore any unnecessary local files
+*.bak
